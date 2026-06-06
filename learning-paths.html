@@ -1,0 +1,406 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Follow structured career learning paths at SkillForge Academy. Go from beginner to professional with expert-designed roadmaps.">
+  <title>Learning Paths — SkillForge Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <nav class="navbar scrolled" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <div class="nav-brand">
+        <a href="index.html" class="logo">
+          <i class="fas fa-graduation-cap" aria-hidden="true"></i>
+          <span>SkillForge <strong>Academy</strong></span>
+        </a>
+      </div>
+      <ul class="nav-menu" id="nav-menu" role="menubar">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="courses.html" class="nav-link">Courses</a></li>
+        <li><a href="learning-paths.html" class="nav-link active">Learning Paths</a></li>
+        <li><a href="instructors.html" class="nav-link">Instructors</a></li>
+        <li><a href="resources.html" class="nav-link">Resources</a></li>
+        <li><a href="success-stories.html" class="nav-link">Success Stories</a></li>
+        <li><a href="faq.html" class="nav-link">FAQ</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark/light mode"><i class="fas fa-moon"></i></button>
+        <a href="courses.html" class="btn btn-primary"><i class="fas fa-rocket"></i> Get Started</a>
+        <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle menu"><i class="fas fa-bars"></i></button>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+  <!-- Page Hero -->
+  <section class="page-hero" aria-labelledby="paths-page-heading">
+    <div class="container">
+      <div class="page-hero-content">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <i class="fas fa-chevron-right"></i>
+          <span>Learning Paths</span>
+        </nav>
+        <h1 id="paths-page-heading" data-aos="fade-up">Structured <span style="color:var(--accent)">Career Paths</span></h1>
+        <p data-aos="fade-up" data-aos-delay="100">Expert-designed roadmaps that take you from complete beginner to job-ready professional. Follow a proven path to your dream tech career.</p>
+        <div data-aos="fade-up" data-aos-delay="200" style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:24px">
+          <span style="background:rgba(255,255,255,0.1);color:#fff;padding:8px 18px;border-radius:20px;font-size:0.88rem;backdrop-filter:blur(10px)">
+            <i class="fas fa-road" style="margin-right:6px"></i>8 Career Paths
+          </span>
+          <span style="background:rgba(255,255,255,0.1);color:#fff;padding:8px 18px;border-radius:20px;font-size:0.88rem;backdrop-filter:blur(10px)">
+            <i class="fas fa-clock" style="margin-right:6px"></i>4–12 Month Programs
+          </span>
+          <span style="background:rgba(255,255,255,0.1);color:#fff;padding:8px 18px;border-radius:20px;font-size:0.88rem;backdrop-filter:blur(10px)">
+            <i class="fas fa-certificate" style="margin-right:6px"></i>Path Certificates
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How Paths Work -->
+  <section class="section-sm" style="background:var(--bg-secondary)" aria-labelledby="how-paths-heading">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up" style="margin-bottom:40px">
+        <h2 id="how-paths-heading" style="font-size:1.8rem">How Learning Paths Work</h2>
+      </div>
+      <div class="grid-4">
+        <div style="text-align:center" data-aos="fade-up" data-aos-delay="100">
+          <div style="width:64px;height:64px;background:var(--primary-glow);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;font-size:1.5rem;color:var(--primary)" aria-hidden="true">1</div>
+          <h4>Choose a Path</h4>
+          <p style="font-size:0.88rem">Select the career path that aligns with your goals and experience level</p>
+        </div>
+        <div style="text-align:center" data-aos="fade-up" data-aos-delay="200">
+          <div style="width:64px;height:64px;background:rgba(13,148,136,0.1);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;font-size:1.5rem;color:var(--secondary)" aria-hidden="true">2</div>
+          <h4>Follow the Curriculum</h4>
+          <p style="font-size:0.88rem">Progress through curated courses in the optimal learning sequence</p>
+        </div>
+        <div style="text-align:center" data-aos="fade-up" data-aos-delay="300">
+          <div style="width:64px;height:64px;background:rgba(249,115,22,0.1);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;font-size:1.5rem;color:var(--accent)" aria-hidden="true">3</div>
+          <h4>Build Projects</h4>
+          <p style="font-size:0.88rem">Create real-world portfolio projects throughout the path</p>
+        </div>
+        <div style="text-align:center" data-aos="fade-up" data-aos-delay="400">
+          <div style="width:64px;height:64px;background:rgba(139,92,246,0.1);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;font-size:1.5rem;color:#8B5CF6" aria-hidden="true">4</div>
+          <h4>Get Certified & Hired</h4>
+          <p style="font-size:0.88rem">Earn your path certificate and access job placement support</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- All Learning Paths -->
+  <section class="section" aria-labelledby="all-paths-heading">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="eyebrow"><i class="fas fa-map-signs"></i> Career Roadmaps</span>
+        <h2 id="all-paths-heading">Choose Your <span class="gradient-text">Learning Path</span></h2>
+        <p>Our structured paths combine the right courses in the perfect order to get you job-ready fast.</p>
+      </div>
+
+      <div class="grid-2">
+
+        <!-- Path 1: Frontend Developer -->
+        <div data-aos="fade-up" data-aos-delay="100">
+          <div class="path-card">
+            <div class="path-card-header path-blue">
+              <div class="path-icon"><i class="fas fa-laptop-code"></i></div>
+              <h3>Frontend Developer</h3>
+              <p>Master HTML, CSS, JavaScript, React, and modern frontend tooling to build stunning web applications</p>
+            </div>
+            <div class="path-card-body">
+              <ul class="path-steps">
+                <li class="path-step"><span class="step-num">1</span><div class="step-info"><strong>HTML5 & CSS3 Fundamentals</strong><span>4 weeks · 24 hours</span></div></li>
+                <li class="path-step"><span class="step-num">2</span><div class="step-info"><strong>Advanced CSS & Sass</strong><span>3 weeks · 18 hours</span></div></li>
+                <li class="path-step"><span class="step-num">3</span><div class="step-info"><strong>JavaScript ES6+ Mastery</strong><span>6 weeks · 40 hours</span></div></li>
+                <li class="path-step"><span class="step-num">4</span><div class="step-info"><strong>React & Redux</strong><span>8 weeks · 52 hours</span></div></li>
+                <li class="path-step"><span class="step-num">5</span><div class="step-info"><strong>TypeScript & Testing</strong><span>4 weeks · 28 hours</span></div></li>
+              </ul>
+            </div>
+            <div class="path-card-footer">
+              <div class="path-meta">
+                <span><i class="fas fa-clock"></i> 6 Months</span>
+                <span><i class="fas fa-book"></i> 12 Courses</span>
+                <span><i class="fas fa-signal"></i> Beginner</span>
+              </div>
+              <a href="courses.html" class="btn btn-primary btn-sm">Start Path</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Path 2: Full Stack Developer -->
+        <div data-aos="fade-up" data-aos-delay="200">
+          <div class="path-card">
+            <div class="path-card-header path-teal">
+              <div class="path-icon"><i class="fas fa-server"></i></div>
+              <h3>Full Stack Developer</h3>
+              <p>Build complete web applications end-to-end with the MERN stack, databases, APIs, and deployment</p>
+            </div>
+            <div class="path-card-body">
+              <ul class="path-steps">
+                <li class="path-step"><span class="step-num">1</span><div class="step-info"><strong>Frontend Fundamentals</strong><span>5 weeks · 30 hours</span></div></li>
+                <li class="path-step"><span class="step-num">2</span><div class="step-info"><strong>React Application Development</strong><span>6 weeks · 42 hours</span></div></li>
+                <li class="path-step"><span class="step-num">3</span><div class="step-info"><strong>Node.js & Express Backend</strong><span>5 weeks · 36 hours</span></div></li>
+                <li class="path-step"><span class="step-num">4</span><div class="step-info"><strong>MongoDB & Database Design</strong><span>4 weeks · 24 hours</span></div></li>
+                <li class="path-step"><span class="step-num">5</span><div class="step-info"><strong>Deployment & DevOps Basics</strong><span>3 weeks · 20 hours</span></div></li>
+              </ul>
+            </div>
+            <div class="path-card-footer">
+              <div class="path-meta">
+                <span><i class="fas fa-clock"></i> 8 Months</span>
+                <span><i class="fas fa-book"></i> 15 Courses</span>
+                <span><i class="fas fa-signal"></i> Intermediate</span>
+              </div>
+              <a href="courses.html" class="btn btn-secondary btn-sm">Start Path</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Path 3: Data Scientist -->
+        <div data-aos="fade-up" data-aos-delay="300">
+          <div class="path-card">
+            <div class="path-card-header path-purple">
+              <div class="path-icon"><i class="fas fa-chart-line"></i></div>
+              <h3>Data Scientist</h3>
+              <p>Go from Python basics to advanced machine learning, deep learning, and real-world data projects</p>
+            </div>
+            <div class="path-card-body">
+              <ul class="path-steps">
+                <li class="path-step"><span class="step-num">1</span><div class="step-info"><strong>Python Programming Fundamentals</strong><span>5 weeks · 30 hours</span></div></li>
+                <li class="path-step"><span class="step-num">2</span><div class="step-info"><strong>Data Analysis with Pandas & NumPy</strong><span>4 weeks · 26 hours</span></div></li>
+                <li class="path-step"><span class="step-num">3</span><div class="step-info"><strong>Data Visualisation & Statistics</strong><span>4 weeks · 24 hours</span></div></li>
+                <li class="path-step"><span class="step-num">4</span><div class="step-info"><strong>Machine Learning with Scikit-Learn</strong><span>7 weeks · 48 hours</span></div></li>
+                <li class="path-step"><span class="step-num">5</span><div class="step-info"><strong>Deep Learning & Neural Networks</strong><span>6 weeks · 44 hours</span></div></li>
+              </ul>
+            </div>
+            <div class="path-card-footer">
+              <div class="path-meta">
+                <span><i class="fas fa-clock"></i> 7 Months</span>
+                <span><i class="fas fa-book"></i> 14 Courses</span>
+                <span><i class="fas fa-signal"></i> Beginner</span>
+              </div>
+              <a href="courses.html" class="btn btn-sm" style="background:linear-gradient(135deg,#7C3AED,#6D28D9);color:#fff">Start Path</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Path 4: Cloud Engineer -->
+        <div data-aos="fade-up" data-aos-delay="400">
+          <div class="path-card">
+            <div class="path-card-header path-orange">
+              <div class="path-icon"><i class="fas fa-cloud"></i></div>
+              <h3>Cloud Engineer</h3>
+              <p>Master AWS, DevOps practices, containerisation, CI/CD, and infrastructure as code</p>
+            </div>
+            <div class="path-card-body">
+              <ul class="path-steps">
+                <li class="path-step"><span class="step-num">1</span><div class="step-info"><strong>Cloud Computing Fundamentals</strong><span>3 weeks · 20 hours</span></div></li>
+                <li class="path-step"><span class="step-num">2</span><div class="step-info"><strong>AWS Core Services & Architecture</strong><span>6 weeks · 38 hours</span></div></li>
+                <li class="path-step"><span class="step-num">3</span><div class="step-info"><strong>Linux & Networking Essentials</strong><span>4 weeks · 26 hours</span></div></li>
+                <li class="path-step"><span class="step-num">4</span><div class="step-info"><strong>Docker & Kubernetes</strong><span>5 weeks · 36 hours</span></div></li>
+                <li class="path-step"><span class="step-num">5</span><div class="step-info"><strong>Terraform & CI/CD Pipelines</strong><span>4 weeks · 30 hours</span></div></li>
+              </ul>
+            </div>
+            <div class="path-card-footer">
+              <div class="path-meta">
+                <span><i class="fas fa-clock"></i> 6 Months</span>
+                <span><i class="fas fa-book"></i> 12 Courses</span>
+                <span><i class="fas fa-signal"></i> Intermediate</span>
+              </div>
+              <a href="courses.html" class="btn btn-accent btn-sm">Start Path</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Path 5: Mobile Developer -->
+        <div data-aos="fade-up" data-aos-delay="100">
+          <div class="path-card">
+            <div class="path-card-header path-green">
+              <div class="path-icon"><i class="fas fa-mobile-alt"></i></div>
+              <h3>Mobile App Developer</h3>
+              <p>Build cross-platform iOS and Android apps with React Native and Flutter, from design to app store</p>
+            </div>
+            <div class="path-card-body">
+              <ul class="path-steps">
+                <li class="path-step"><span class="step-num">1</span><div class="step-info"><strong>JavaScript & React Basics</strong><span>5 weeks · 32 hours</span></div></li>
+                <li class="path-step"><span class="step-num">2</span><div class="step-info"><strong>React Native Fundamentals</strong><span>5 weeks · 35 hours</span></div></li>
+                <li class="path-step"><span class="step-num">3</span><div class="step-info"><strong>Navigation & State Management</strong><span>4 weeks · 26 hours</span></div></li>
+                <li class="path-step"><span class="step-num">4</span><div class="step-info"><strong>Firebase & Backend Integration</strong><span>4 weeks · 28 hours</span></div></li>
+                <li class="path-step"><span class="step-num">5</span><div class="step-info"><strong>App Store Publishing & Monetisation</strong><span>2 weeks · 14 hours</span></div></li>
+              </ul>
+            </div>
+            <div class="path-card-footer">
+              <div class="path-meta">
+                <span><i class="fas fa-clock"></i> 5 Months</span>
+                <span><i class="fas fa-book"></i> 10 Courses</span>
+                <span><i class="fas fa-signal"></i> Beginner</span>
+              </div>
+              <a href="courses.html" class="btn btn-sm" style="background:linear-gradient(135deg,#059669,#047857);color:#fff">Start Path</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Path 6: Cybersecurity Specialist -->
+        <div data-aos="fade-up" data-aos-delay="200">
+          <div class="path-card">
+            <div class="path-card-header path-pink">
+              <div class="path-icon"><i class="fas fa-shield-alt"></i></div>
+              <h3>Cybersecurity Specialist</h3>
+              <p>Learn ethical hacking, network security, penetration testing, and prepare for industry certifications</p>
+            </div>
+            <div class="path-card-body">
+              <ul class="path-steps">
+                <li class="path-step"><span class="step-num">1</span><div class="step-info"><strong>Networking & Linux Fundamentals</strong><span>5 weeks · 30 hours</span></div></li>
+                <li class="path-step"><span class="step-num">2</span><div class="step-info"><strong>CompTIA Security+ Preparation</strong><span>6 weeks · 40 hours</span></div></li>
+                <li class="path-step"><span class="step-num">3</span><div class="step-info"><strong>Ethical Hacking & Penetration Testing</strong><span>7 weeks · 50 hours</span></div></li>
+                <li class="path-step"><span class="step-num">4</span><div class="step-info"><strong>Web Application Security & OWASP</strong><span>4 weeks · 28 hours</span></div></li>
+                <li class="path-step"><span class="step-num">5</span><div class="step-info"><strong>Incident Response & SOC Analysis</strong><span>4 weeks · 26 hours</span></div></li>
+              </ul>
+            </div>
+            <div class="path-card-footer">
+              <div class="path-meta">
+                <span><i class="fas fa-clock"></i> 9 Months</span>
+                <span><i class="fas fa-book"></i> 16 Courses</span>
+                <span><i class="fas fa-signal"></i> Beginner</span>
+              </div>
+              <a href="courses.html" class="btn btn-sm" style="background:linear-gradient(135deg,#EC4899,#DB2777);color:#fff">Start Path</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Path Comparison Table -->
+  <section class="section" style="background:var(--bg-secondary)" aria-labelledby="compare-heading">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="eyebrow"><i class="fas fa-table"></i> Compare Paths</span>
+        <h2 id="compare-heading">Path <span class="gradient-text">Comparison</span></h2>
+      </div>
+      <div style="overflow-x:auto;border-radius:var(--radius-lg);border:1px solid var(--border);box-shadow:var(--shadow-md)" data-aos="fade-up">
+        <table style="width:100%;border-collapse:collapse;background:var(--bg-card)">
+          <thead>
+            <tr style="background:linear-gradient(135deg,var(--primary),var(--secondary));color:#fff">
+              <th style="padding:18px 24px;text-align:left;font-family:var(--font-sans)">Learning Path</th>
+              <th style="padding:18px 24px;text-align:center;font-family:var(--font-sans)">Duration</th>
+              <th style="padding:18px 24px;text-align:center;font-family:var(--font-sans)">Courses</th>
+              <th style="padding:18px 24px;text-align:center;font-family:var(--font-sans)">Level</th>
+              <th style="padding:18px 24px;text-align:center;font-family:var(--font-sans)">Avg Salary After</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom:1px solid var(--border)">
+              <td style="padding:16px 24px;font-weight:600;color:var(--text)"><i class="fas fa-laptop-code" style="color:var(--primary);margin-right:10px"></i>Frontend Developer</td>
+              <td style="padding:16px 24px;text-align:center;color:var(--text-light)">6 Months</td>
+              <td style="padding:16px 24px;text-align:center;color:var(--text-light)">12</td>
+              <td style="padding:16px 24px;text-align:center"><span style="background:rgba(34,197,94,0.1);color:#16A34A;padding:4px 12px;border-radius:20px;font-size:0.82rem;font-weight:600">Beginner</span></td>
+              <td style="padding:16px 24px;text-align:center;font-weight:700;color:var(--primary)">$85,000</td>
+            </tr>
+            <tr style="border-bottom:1px solid var(--border);background:rgba(37,99,235,0.02)">
+              <td style="padding:16px 24px;font-weight:600;color:var(--text)"><i class="fas fa-server" style="color:var(--secondary);margin-right:10px"></i>Full Stack Developer</td>
+              <td style="padding:16px 24px;text-align:center;color:var(--text-light)">8 Months</td>
+              <td style="padding:16px 24px;text-align:center;color:var(--text-light)">15</td>
+              <td style="padding:16px 24px;text-align:center"><span style="background:rgba(249,115,22,0.1);color:var(--accent);padding:4px 12px;border-radius:20px;font-size:0.82rem;font-weight:600">Intermediate</span></td>
+              <td style="padding:16px 24px;text-align:center;font-weight:700;color:var(--primary)">$115,000</td>
+            </tr>
+            <tr style="border-bottom:1px solid var(--border)">
+              <td style="padding:16px 24px;font-weight:600;color:var(--text)"><i class="fas fa-chart-line" style="color:#7C3AED;margin-right:10px"></i>Data Scientist</td>
+              <td style="padding:16px 24px;text-align:center;color:var(--text-light)">7 Months</td>
+              <td style="padding:16px 24px;text-align:center;color:var(--text-light)">14</td>
+              <td style="padding:16px 24px;text-align:center"><span style="background:rgba(34,197,94,0.1);color:#16A34A;padding:4px 12px;border-radius:20px;font-size:0.82rem;font-weight:600">Beginner</span></td>
+              <td style="padding:16px 24px;text-align:center;font-weight:700;color:var(--primary)">$125,000</td>
+            </tr>
+            <tr style="border-bottom:1px solid var(--border);background:rgba(37,99,235,0.02)">
+              <td style="padding:16px 24px;font-weight:600;color:var(--text)"><i class="fas fa-cloud" style="color:var(--accent);margin-right:10px"></i>Cloud Engineer</td>
+              <td style="padding:16px 24px;text-align:center;color:var(--text-light)">6 Months</td>
+              <td style="padding:16px 24px;text-align:center;color:var(--text-light)">12</td>
+              <td style="padding:16px 24px;text-align:center"><span style="background:rgba(249,115,22,0.1);color:var(--accent);padding:4px 12px;border-radius:20px;font-size:0.82rem;font-weight:600">Intermediate</span></td>
+              <td style="padding:16px 24px;text-align:center;font-weight:700;color:var(--primary)">$140,000</td>
+            </tr>
+            <tr style="border-bottom:1px solid var(--border)">
+              <td style="padding:16px 24px;font-weight:600;color:var(--text)"><i class="fas fa-mobile-alt" style="color:#059669;margin-right:10px"></i>Mobile Developer</td>
+              <td style="padding:16px 24px;text-align:center;color:var(--text-light)">5 Months</td>
+              <td style="padding:16px 24px;text-align:center;color:var(--text-light)">10</td>
+              <td style="padding:16px 24px;text-align:center"><span style="background:rgba(34,197,94,0.1);color:#16A34A;padding:4px 12px;border-radius:20px;font-size:0.82rem;font-weight:600">Beginner</span></td>
+              <td style="padding:16px 24px;text-align:center;font-weight:700;color:var(--primary)">$110,000</td>
+            </tr>
+            <tr>
+              <td style="padding:16px 24px;font-weight:600;color:var(--text);background:rgba(37,99,235,0.02)"><i class="fas fa-shield-alt" style="color:#EC4899;margin-right:10px"></i>Cybersecurity Specialist</td>
+              <td style="padding:16px 24px;text-align:center;color:var(--text-light);background:rgba(37,99,235,0.02)">9 Months</td>
+              <td style="padding:16px 24px;text-align:center;color:var(--text-light);background:rgba(37,99,235,0.02)">16</td>
+              <td style="padding:16px 24px;text-align:center;background:rgba(37,99,235,0.02)"><span style="background:rgba(34,197,94,0.1);color:#16A34A;padding:4px 12px;border-radius:20px;font-size:0.82rem;font-weight:600">Beginner</span></td>
+              <td style="padding:16px 24px;text-align:center;font-weight:700;color:var(--primary);background:rgba(37,99,235,0.02)">$120,000</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="newsletter-section" aria-labelledby="paths-cta-heading">
+    <div class="container">
+      <div class="newsletter-content" data-aos="fade-up">
+        <h2 id="paths-cta-heading">Not Sure Which Path Is Right for You?</h2>
+        <p>Take our free 5-minute career assessment and get a personalised learning path recommendation.</p>
+        <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:8px">
+          <a href="contact.html" class="btn btn-accent btn-lg">
+            <i class="fas fa-compass"></i> Take Career Assessment
+          </a>
+          <a href="courses.html" class="btn btn-outline-white btn-lg">
+            <i class="fas fa-book"></i> Browse All Courses
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo"><i class="fas fa-graduation-cap"></i><span>SkillForge <strong>Academy</strong></span></a>
+          <p>Empowering learners worldwide with premium, industry-relevant tech education.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-links"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="courses.html">Courses</a></li><li><a href="learning-paths.html">Learning Paths</a></li><li><a href="instructors.html">Instructors</a></li><li><a href="resources.html">Resources</a></li></ul></div>
+        <div class="footer-links"><h4>Support</h4><ul><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact Us</a></li><li><a href="success-stories.html">Success Stories</a></li><li><a href="#">Privacy Policy</a></li><li><a href="#">Terms of Service</a></li></ul></div>
+        <div class="footer-newsletter"><h4>Stay Updated</h4><p>Get latest courses and tech news weekly.</p><form class="footer-newsletter-form" id="footer-newsletter" novalidate><input type="email" placeholder="Your email address" aria-label="Newsletter email" required><button type="submit" class="btn btn-primary">Subscribe</button></form></div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 SkillForge Academy. All rights reserved.</p>
+        <p>Designed with <i class="fas fa-heart"></i> for learners worldwide.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/ajax.js"></script>
+</body>
+</html>
+

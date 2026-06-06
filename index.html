@@ -1,0 +1,722 @@
+﻿<!DOCTYPE html>
+<!-- HTML5 Feature: DOCTYPE declaration -->
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <!-- HTML5 Feature: Viewport meta for responsive design -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SkillForge Academy — Premium online learning platform. Learn web development, AI, cloud computing, data science, and more from industry experts.">
+  <meta name="keywords" content="online learning, courses, web development, data science, AI, programming, SkillForge Academy">
+  <meta property="og:title" content="SkillForge Academy — Learn. Grow. Succeed.">
+  <meta property="og:description" content="Premium online learning with expert instructors.">
+  <title>SkillForge Academy — Learn. Grow. Succeed.</title>
+
+  <!-- Google Fonts: Poppins + Inter (Typography Feature) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- CDN Libraries -->
+  <!-- Bootstrap 5 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <!-- AOS — Animate On Scroll -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+  <!-- Swiper.js -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <!-- Lightbox2 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Alert Banner -->
+  <div class="alert-banner">
+    🎓 <strong>Limited Time:</strong> Get 70% off all courses this week!
+    <a href="courses.html">Browse Now →</a>
+    <button class="alert-banner-close" style="background:none;border:none;color:rgba(255,255,255,0.7);margin-left:16px;cursor:pointer" aria-label="Close">✕</button>
+  </div>
+
+  <!-- ─── NAVIGATION (jQuery: Sticky + Mobile Menu + Dark Mode) ─── -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <div class="nav-brand">
+        <a href="index.html" class="logo" aria-label="SkillForge Academy Home">
+          <i class="fas fa-graduation-cap" aria-hidden="true"></i>
+          <span>SkillForge <strong>Academy</strong></span>
+        </a>
+      </div>
+
+      <ul class="nav-menu" id="nav-menu" role="menubar">
+        <li role="none"><a href="index.html" class="nav-link active" role="menuitem">Home</a></li>
+        <li role="none"><a href="courses.html" class="nav-link" role="menuitem">Courses</a></li>
+        <li role="none"><a href="learning-paths.html" class="nav-link" role="menuitem">Learning Paths</a></li>
+        <li role="none"><a href="instructors.html" class="nav-link" role="menuitem">Instructors</a></li>
+        <li role="none"><a href="resources.html" class="nav-link" role="menuitem">Resources</a></li>
+        <li role="none"><a href="success-stories.html" class="nav-link" role="menuitem">Success Stories</a></li>
+        <li role="none"><a href="faq.html" class="nav-link" role="menuitem">FAQ</a></li>
+        <li role="none"><a href="contact.html" class="nav-link" role="menuitem">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark/light mode">
+          <i class="fas fa-moon" aria-hidden="true"></i>
+        </button>
+        <a href="courses.html" class="btn btn-primary">
+          <i class="fas fa-rocket" aria-hidden="true"></i> Get Started
+        </a>
+        <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Open navigation menu" aria-expanded="false">
+          <i class="fas fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+  <!-- ─── HERO SECTION (Swiper.js + CSS Animations) ─── -->
+  <section class="hero" id="hero" aria-label="Hero section">
+    <!-- Swiper Background Slider -->
+    <div class="hero-swiper swiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1920&auto=format&fit=crop" alt="Students learning online" loading="eager">
+        </div>
+        <div class="swiper-slide">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1920&auto=format&fit=crop" alt="Professional online education" loading="lazy">
+        </div>
+        <div class="swiper-slide">
+          <img src="https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?w=1920&auto=format&fit=crop" alt="Technology and coding" loading="lazy">
+        </div>
+      </div>
+    </div>
+    <div class="hero-overlay"></div>
+
+    <div class="container">
+      <div class="hero-content">
+        <!-- HTML5 Feature: Article/Section semantic elements -->
+        <div class="hero-badge" data-aos="fade-down" data-aos-delay="100">
+          <span class="dot" aria-hidden="true"></span>
+          ✨ #1 Online Learning Platform 2025
+        </div>
+
+        <h1 data-aos="fade-up" data-aos-delay="200">
+          Master In-Demand<br>
+          <span class="highlight">Tech Skills</span> Online
+        </h1>
+
+        <p data-aos="fade-up" data-aos-delay="300">
+          Join 500,000+ students worldwide learning with expert instructors.
+          Industry-ready courses, learning paths, and career support — all in one place.
+        </p>
+
+        <div class="hero-actions" data-aos="fade-up" data-aos-delay="400">
+          <a href="courses.html" class="btn btn-accent btn-lg">
+            <i class="fas fa-play-circle" aria-hidden="true"></i> Explore Courses
+          </a>
+          <a href="learning-paths.html" class="btn btn-outline-white btn-lg">
+            <i class="fas fa-road" aria-hidden="true"></i> View Learning Paths
+          </a>
+        </div>
+
+        <div class="hero-stats" data-aos="fade-up" data-aos-delay="500">
+          <div class="hero-stat">
+            <div class="hero-stat-number">500K+</div>
+            <div class="hero-stat-label">Active Students</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-number">1,200+</div>
+            <div class="hero-stat-label">Expert Courses</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-number">150+</div>
+            <div class="hero-stat-label">Expert Instructors</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-number">98%</div>
+            <div class="hero-stat-label">Satisfaction Rate</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Floating cards decoration -->
+    <div class="hero-floating-cards" aria-hidden="true">
+      <div class="floating-card">
+        <div class="floating-card-icon blue"><i class="fas fa-trophy"></i></div>
+        <div class="floating-card-text">
+          <strong>Top Rated Platform</strong>
+          <span>4.9/5 average rating</span>
+        </div>
+      </div>
+      <div class="floating-card">
+        <div class="floating-card-icon green"><i class="fas fa-certificate"></i></div>
+        <div class="floating-card-text">
+          <strong>Certificates</strong>
+          <span>Industry recognised</span>
+        </div>
+      </div>
+      <div class="floating-card">
+        <div class="floating-card-icon orange"><i class="fas fa-users"></i></div>
+        <div class="floating-card-text">
+          <strong>Community</strong>
+          <span>500K+ learners</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── ANIMATED STATISTICS (jQuery CountUp + CSS) ─── -->
+  <section class="stats-section" id="stats" aria-label="Platform statistics">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item" data-aos="zoom-in" data-aos-delay="100">
+          <div class="stat-icon" aria-hidden="true"><i class="fas fa-graduation-cap"></i></div>
+          <div class="stat-number" data-count="500000" data-suffix="+" aria-label="500,000+ students">0</div>
+          <div class="stat-label">Students Worldwide</div>
+        </div>
+        <div class="stat-item" data-aos="zoom-in" data-aos-delay="200">
+          <div class="stat-icon" aria-hidden="true"><i class="fas fa-book-open"></i></div>
+          <div class="stat-number" data-count="1200" data-suffix="+" aria-label="1,200+ courses">0</div>
+          <div class="stat-label">Expert Courses</div>
+        </div>
+        <div class="stat-item" data-aos="zoom-in" data-aos-delay="300">
+          <div class="stat-icon" aria-hidden="true"><i class="fas fa-chalkboard-teacher"></i></div>
+          <div class="stat-number" data-count="150" data-suffix="+" aria-label="150+ instructors">0</div>
+          <div class="stat-label">Expert Instructors</div>
+        </div>
+        <div class="stat-item" data-aos="zoom-in" data-aos-delay="400">
+          <div class="stat-icon" aria-hidden="true"><i class="fas fa-certificate"></i></div>
+          <div class="stat-number" data-count="98" data-suffix="%" aria-label="98% satisfaction">0</div>
+          <div class="stat-label">Satisfaction Rate</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── COURSE CATEGORIES ─── -->
+  <section class="section bg-grid" id="categories" aria-labelledby="categories-heading">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="eyebrow"><i class="fas fa-th" aria-hidden="true"></i> Browse Categories</span>
+        <h2 id="categories-heading">Explore Our <span class="gradient-text">Course Categories</span></h2>
+        <p>From web development to AI, find the perfect course to match your career goals and interests.</p>
+      </div>
+
+      <!-- CSS Grid Feature: Responsive grid layout -->
+      <div class="grid-4">
+        <div data-aos="fade-up" data-aos-delay="100">
+          <a href="courses.html?cat=web-development" class="category-card" aria-label="Web Development - 245 courses">
+            <div class="category-icon blue" aria-hidden="true"><i class="fas fa-code"></i></div>
+            <h3>Web Development</h3>
+            <p>HTML, CSS, JavaScript, React, Node.js</p>
+            <span class="category-count">245 Courses</span>
+          </a>
+        </div>
+        <div data-aos="fade-up" data-aos-delay="150">
+          <a href="courses.html?cat=mobile-development" class="category-card" aria-label="Mobile Development - 120 courses">
+            <div class="category-icon teal" aria-hidden="true"><i class="fas fa-mobile-alt"></i></div>
+            <h3>Mobile Development</h3>
+            <p>React Native, Flutter, iOS, Android</p>
+            <span class="category-count">120 Courses</span>
+          </a>
+        </div>
+        <div data-aos="fade-up" data-aos-delay="200">
+          <a href="courses.html?cat=ai-ml" class="category-card" aria-label="AI & Machine Learning - 98 courses">
+            <div class="category-icon purple" aria-hidden="true"><i class="fas fa-brain"></i></div>
+            <h3>AI & Machine Learning</h3>
+            <p>TensorFlow, PyTorch, Deep Learning</p>
+            <span class="category-count">98 Courses</span>
+          </a>
+        </div>
+        <div data-aos="fade-up" data-aos-delay="250">
+          <a href="courses.html?cat=cloud-computing" class="category-card" aria-label="Cloud Computing - 87 courses">
+            <div class="category-icon orange" aria-hidden="true"><i class="fas fa-cloud"></i></div>
+            <h3>Cloud Computing</h3>
+            <p>AWS, Azure, GCP, DevOps, Kubernetes</p>
+            <span class="category-count">87 Courses</span>
+          </a>
+        </div>
+        <div data-aos="fade-up" data-aos-delay="300">
+          <a href="courses.html?cat=cybersecurity" class="category-card" aria-label="Cybersecurity - 74 courses">
+            <div class="category-icon red" aria-hidden="true"><i class="fas fa-shield-alt"></i></div>
+            <h3>Cybersecurity</h3>
+            <p>Ethical Hacking, Network Security, CEH</p>
+            <span class="category-count">74 Courses</span>
+          </a>
+        </div>
+        <div data-aos="fade-up" data-aos-delay="350">
+          <a href="courses.html?cat=data-science" class="category-card" aria-label="Data Science - 156 courses">
+            <div class="category-icon green" aria-hidden="true"><i class="fas fa-chart-bar"></i></div>
+            <h3>Data Science</h3>
+            <p>Python, SQL, Analytics, Visualization</p>
+            <span class="category-count">156 Courses</span>
+          </a>
+        </div>
+        <div data-aos="fade-up" data-aos-delay="400">
+          <a href="courses.html?cat=ui-ux-design" class="category-card" aria-label="UI/UX Design - 63 courses">
+            <div class="category-icon pink" aria-hidden="true"><i class="fas fa-palette"></i></div>
+            <h3>UI/UX Design</h3>
+            <p>Figma, User Research, Prototyping</p>
+            <span class="category-count">63 Courses</span>
+          </a>
+        </div>
+        <div data-aos="fade-up" data-aos-delay="450">
+          <a href="courses.html" class="category-card" aria-label="More categories">
+            <div class="category-icon yellow" aria-hidden="true"><i class="fas fa-ellipsis-h"></i></div>
+            <h3>More Categories</h3>
+            <p>Business, Marketing, Photography & more</p>
+            <span class="category-count">200+ Courses</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── POPULAR COURSES (AJAX Feature 1: Loaded from courses.json) ─── -->
+  <section class="section" style="background:var(--bg-secondary)" id="popular-courses" aria-labelledby="popular-heading">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="eyebrow"><i class="fas fa-fire" aria-hidden="true"></i> Most Popular</span>
+        <h2 id="popular-heading">Top-Rated <span class="gradient-text">Courses</span></h2>
+        <p>Handpicked courses loved by thousands of learners. Start your journey with the best content available.</p>
+      </div>
+
+      <!-- Course grid — populated by AJAX (ajax.js) -->
+      <div class="grid-3 courses-grid" id="popular-courses-grid" role="list" aria-label="Popular courses">
+        <!-- AJAX: Courses loaded from data/courses.json -->
+        <div class="loading-spinner" style="grid-column:1/-1">
+          <div class="spinner"></div>
+        </div>
+      </div>
+
+      <div class="text-center mt-32" data-aos="fade-up">
+        <a href="courses.html" class="btn btn-primary btn-lg">
+          <i class="fas fa-th-large" aria-hidden="true"></i> View All Courses
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── LEARNING PATHS PREVIEW ─── -->
+  <section class="section" id="learning-paths-preview" aria-labelledby="paths-heading">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="eyebrow"><i class="fas fa-road" aria-hidden="true"></i> Career Roadmaps</span>
+        <h2 id="paths-heading">Structured <span class="gradient-text">Learning Paths</span></h2>
+        <p>Follow our expert-designed career roadmaps to go from beginner to job-ready professional.</p>
+      </div>
+
+      <div class="grid-2">
+        <!-- Frontend Developer Path -->
+        <div data-aos="fade-right" data-aos-delay="100">
+          <div class="path-card">
+            <div class="path-card-header path-blue">
+              <div class="path-icon" aria-hidden="true"><i class="fas fa-laptop-code"></i></div>
+              <h3>Frontend Developer</h3>
+              <p>Master modern web development from HTML to React and beyond</p>
+            </div>
+            <div class="path-card-body">
+              <ul class="path-steps">
+                <li class="path-step">
+                  <span class="step-num">1</span>
+                  <div class="step-info"><strong>HTML5 & CSS3 Fundamentals</strong><span>4 weeks · Beginner</span></div>
+                </li>
+                <li class="path-step">
+                  <span class="step-num">2</span>
+                  <div class="step-info"><strong>JavaScript & DOM Mastery</strong><span>6 weeks · Intermediate</span></div>
+                </li>
+                <li class="path-step">
+                  <span class="step-num">3</span>
+                  <div class="step-info"><strong>React & State Management</strong><span>8 weeks · Intermediate</span></div>
+                </li>
+                <li class="path-step">
+                  <span class="step-num">4</span>
+                  <div class="step-info"><strong>TypeScript & Testing</strong><span>4 weeks · Advanced</span></div>
+                </li>
+              </ul>
+            </div>
+            <div class="path-card-footer">
+              <div class="path-meta">
+                <span><i class="fas fa-clock" aria-hidden="true"></i> 6 Months</span>
+                <span><i class="fas fa-book" aria-hidden="true"></i> 12 Courses</span>
+                <span><i class="fas fa-signal" aria-hidden="true"></i> Beginner</span>
+              </div>
+              <a href="learning-paths.html" class="btn btn-primary btn-sm">Start Path</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Data Scientist Path -->
+        <div data-aos="fade-left" data-aos-delay="200">
+          <div class="path-card">
+            <div class="path-card-header path-teal">
+              <div class="path-icon" aria-hidden="true"><i class="fas fa-chart-line"></i></div>
+              <h3>Data Scientist</h3>
+              <p>Go from data basics to machine learning and AI expertise</p>
+            </div>
+            <div class="path-card-body">
+              <ul class="path-steps">
+                <li class="path-step">
+                  <span class="step-num">1</span>
+                  <div class="step-info"><strong>Python & Data Structures</strong><span>5 weeks · Beginner</span></div>
+                </li>
+                <li class="path-step">
+                  <span class="step-num">2</span>
+                  <div class="step-info"><strong>Statistics & Data Analysis</strong><span>6 weeks · Intermediate</span></div>
+                </li>
+                <li class="path-step">
+                  <span class="step-num">3</span>
+                  <div class="step-info"><strong>Machine Learning Algorithms</strong><span>8 weeks · Intermediate</span></div>
+                </li>
+                <li class="path-step">
+                  <span class="step-num">4</span>
+                  <div class="step-info"><strong>Deep Learning & AI</strong><span>6 weeks · Advanced</span></div>
+                </li>
+              </ul>
+            </div>
+            <div class="path-card-footer">
+              <div class="path-meta">
+                <span><i class="fas fa-clock" aria-hidden="true"></i> 7 Months</span>
+                <span><i class="fas fa-book" aria-hidden="true"></i> 14 Courses</span>
+                <span><i class="fas fa-signal" aria-hidden="true"></i> Beginner</span>
+              </div>
+              <a href="learning-paths.html" class="btn btn-secondary btn-sm">Start Path</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-32" data-aos="fade-up">
+        <a href="learning-paths.html" class="btn btn-outline btn-lg">
+          <i class="fas fa-map-signs" aria-hidden="true"></i> Explore All Learning Paths
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FEATURED INSTRUCTORS ─── -->
+  <section class="section" style="background:var(--bg-secondary)" id="instructors-preview" aria-labelledby="instructors-heading">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="eyebrow"><i class="fas fa-chalkboard-teacher" aria-hidden="true"></i> Meet the Experts</span>
+        <h2 id="instructors-heading">Learn from <span class="gradient-text">Industry Leaders</span></h2>
+        <p>Our instructors are working professionals with real-world experience at top tech companies worldwide.</p>
+      </div>
+
+      <div class="grid-4">
+        <!-- Instructor 1 -->
+        <div data-aos="fade-up" data-aos-delay="100">
+          <div class="instructor-card">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=300&auto=format&fit=crop&face" alt="Dr. Sarah Mitchell — Web Development Expert" class="instructor-avatar" loading="lazy">
+            <h3>Dr. Sarah Mitchell</h3>
+            <span class="instructor-role">Senior Web Architect</span>
+            <p class="instructor-company">Ex-Google · Stanford CS PhD</p>
+            <div class="instructor-stats">
+              <div class="instructor-stat">
+                <strong>45K</strong><span>Students</span>
+              </div>
+              <div class="instructor-stat">
+                <strong>4.9</strong><span>Rating</span>
+              </div>
+              <div class="instructor-stat">
+                <strong>8</strong><span>Courses</span>
+              </div>
+            </div>
+            <div class="instructor-social">
+              <a href="#" class="social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#" class="social-btn" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" class="social-btn" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Instructor 2 -->
+        <div data-aos="fade-up" data-aos-delay="200">
+          <div class="instructor-card">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&auto=format&fit=crop&face" alt="Prof. James Chen — Data Science Expert" class="instructor-avatar" loading="lazy">
+            <h3>Prof. James Chen</h3>
+            <span class="instructor-role">AI/ML Research Scientist</span>
+            <p class="instructor-company">MIT PhD · Amazon AI Alumni</p>
+            <div class="instructor-stats">
+              <div class="instructor-stat">
+                <strong>38K</strong><span>Students</span>
+              </div>
+              <div class="instructor-stat">
+                <strong>4.8</strong><span>Rating</span>
+              </div>
+              <div class="instructor-stat">
+                <strong>6</strong><span>Courses</span>
+              </div>
+            </div>
+            <div class="instructor-social">
+              <a href="#" class="social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#" class="social-btn" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" class="social-btn" aria-label="Google Scholar"><i class="fas fa-graduation-cap"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Instructor 3 -->
+        <div data-aos="fade-up" data-aos-delay="300">
+          <div class="instructor-card">
+            <img src="https://images.unsplash.com/photo-1568602471122-7832951cc4c5?w=300&auto=format&fit=crop&face" alt="Mark Davidson — Cloud Computing Expert" class="instructor-avatar" loading="lazy">
+            <h3>Mark Davidson</h3>
+            <span class="instructor-role">Cloud Solutions Architect</span>
+            <p class="instructor-company">AWS Certified · Microsoft MVP</p>
+            <div class="instructor-stats">
+              <div class="instructor-stat">
+                <strong>29K</strong><span>Students</span>
+              </div>
+              <div class="instructor-stat">
+                <strong>4.7</strong><span>Rating</span>
+              </div>
+              <div class="instructor-stat">
+                <strong>5</strong><span>Courses</span>
+              </div>
+            </div>
+            <div class="instructor-social">
+              <a href="#" class="social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#" class="social-btn" aria-label="Website"><i class="fas fa-globe"></i></a>
+              <a href="#" class="social-btn" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Instructor 4 -->
+        <div data-aos="fade-up" data-aos-delay="400">
+          <div class="instructor-card">
+            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=300&auto=format&fit=crop&face" alt="Emily Rodriguez — Mobile Development Expert" class="instructor-avatar" loading="lazy">
+            <h3>Emily Rodriguez</h3>
+            <span class="instructor-role">Senior Mobile Engineer</span>
+            <p class="instructor-company">Ex-Meta · Spotify Engineering</p>
+            <div class="instructor-stats">
+              <div class="instructor-stat">
+                <strong>22K</strong><span>Students</span>
+              </div>
+              <div class="instructor-stat">
+                <strong>4.8</strong><span>Rating</span>
+              </div>
+              <div class="instructor-stat">
+                <strong>4</strong><span>Courses</span>
+              </div>
+            </div>
+            <div class="instructor-social">
+              <a href="#" class="social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#" class="social-btn" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" class="social-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-32" data-aos="fade-up">
+        <a href="instructors.html" class="btn btn-outline btn-lg">
+          <i class="fas fa-users" aria-hidden="true"></i> Meet All Instructors
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── STUDENT TESTIMONIALS (AJAX Feature 3: Swiper Slider) ─── -->
+  <section class="section" id="testimonials" aria-labelledby="testimonials-heading">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="eyebrow"><i class="fas fa-star" aria-hidden="true"></i> Student Love</span>
+        <h2 id="testimonials-heading">What Our <span class="gradient-text">Students Say</span></h2>
+        <p>Real stories from real students who transformed their careers with SkillForge Academy.</p>
+      </div>
+
+      <!-- AJAX Feature 3: Testimonials loaded from data/testimonials.json (ajax.js) -->
+      <div id="home-testimonials" aria-live="polite" aria-label="Student testimonials">
+        <div class="loading-spinner">
+          <div class="spinner"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── WHY CHOOSE US ─── -->
+  <section class="section" style="background:var(--bg-secondary)" id="why-us" aria-labelledby="why-heading">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="eyebrow"><i class="fas fa-award" aria-hidden="true"></i> Our Advantages</span>
+        <h2 id="why-heading">Why Choose <span class="gradient-text">SkillForge Academy</span>?</h2>
+        <p>We go beyond just teaching — we prepare you for the real world with cutting-edge content and support.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="highlight-box" data-aos="fade-up" data-aos-delay="100">
+          <div style="font-size:2.5rem;color:var(--primary);margin-bottom:16px" aria-hidden="true">
+            <i class="fas fa-video"></i>
+          </div>
+          <h3>HD Video Lectures</h3>
+          <p>All courses include high-quality 1080p video lectures with downloadable resources and subtitles in 20+ languages.</p>
+        </div>
+        <div class="highlight-box" data-aos="fade-up" data-aos-delay="200">
+          <div style="font-size:2.5rem;color:var(--secondary);margin-bottom:16px" aria-hidden="true">
+            <i class="fas fa-project-diagram"></i>
+          </div>
+          <h3>Real-World Projects</h3>
+          <p>Build a portfolio of 5-10 industry-grade projects per course that demonstrate your skills to employers.</p>
+        </div>
+        <div class="highlight-box" data-aos="fade-up" data-aos-delay="300">
+          <div style="font-size:2.5rem;color:var(--accent);margin-bottom:16px" aria-hidden="true">
+            <i class="fas fa-infinity"></i>
+          </div>
+          <h3>Lifetime Access</h3>
+          <p>Pay once, learn forever. Access all course content, updates, and new materials at no extra cost — forever.</p>
+        </div>
+        <div class="highlight-box" data-aos="fade-up" data-aos-delay="400">
+          <div style="font-size:2.5rem;color:#8B5CF6;margin-bottom:16px" aria-hidden="true">
+            <i class="fas fa-certificate"></i>
+          </div>
+          <h3>Verified Certificates</h3>
+          <p>Earn certificates recognised by 5,000+ employers worldwide. Share directly to LinkedIn with one click.</p>
+        </div>
+        <div class="highlight-box" data-aos="fade-up" data-aos-delay="500">
+          <div style="font-size:2.5rem;color:#EF4444;margin-bottom:16px" aria-hidden="true">
+            <i class="fas fa-headset"></i>
+          </div>
+          <h3>Expert Mentorship</h3>
+          <p>Get personalised feedback and 1-on-1 mentorship from instructors with 10+ years of industry experience.</p>
+        </div>
+        <div class="highlight-box" data-aos="fade-up" data-aos-delay="600">
+          <div style="font-size:2.5rem;color:#16A34A;margin-bottom:16px" aria-hidden="true">
+            <i class="fas fa-briefcase"></i>
+          </div>
+          <h3>Career Support</h3>
+          <p>Resume reviews, mock interviews, job placement assistance, and access to our exclusive hiring partner network.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── NEWSLETTER (AJAX Feature 6) ─── -->
+  <section class="newsletter-section" id="newsletter" aria-labelledby="newsletter-heading">
+    <div class="container">
+      <div class="newsletter-content" data-aos="fade-up">
+        <span class="eyebrow" style="color:#fff;background:rgba(255,255,255,0.15)">
+          <i class="fas fa-envelope" aria-hidden="true"></i> Free Newsletter
+        </span>
+        <h2 id="newsletter-heading">Get Weekly Learning Tips & Exclusive Deals</h2>
+        <p>Join 200,000+ subscribers. Unsubscribe anytime.</p>
+        <!-- AJAX Feature 6: Newsletter subscription simulation -->
+        <form class="newsletter-form" id="newsletter-main" novalidate aria-label="Newsletter subscription form">
+          <input type="email" placeholder="Enter your email address" aria-label="Email address" required>
+          <button type="submit" class="btn btn-accent">
+            <i class="fas fa-envelope" aria-hidden="true"></i> Subscribe Free
+          </button>
+        </form>
+        <p style="font-size:0.85rem;margin-top:12px;color:rgba(255,255,255,0.6)">
+          <i class="fas fa-lock" aria-hidden="true"></i> No spam ever. Your privacy is protected.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── TECHNOLOGY PARTNERS ─── -->
+  <section class="section-sm" style="background:var(--bg)" aria-label="Technology partners">
+    <div class="container">
+      <p class="text-center text-muted mb-24" style="font-size:0.9rem;font-weight:600;text-transform:uppercase;letter-spacing:0.1em">
+        Technologies Covered in Our Courses
+      </p>
+      <div style="display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:32px;opacity:0.5">
+        <span style="font-size:2.2rem;color:var(--text)" title="JavaScript"><i class="fab fa-js-square" aria-label="JavaScript"></i></span>
+        <span style="font-size:2.2rem;color:var(--text)" title="React"><i class="fab fa-react" aria-label="React"></i></span>
+        <span style="font-size:2.2rem;color:var(--text)" title="Python"><i class="fab fa-python" aria-label="Python"></i></span>
+        <span style="font-size:2.2rem;color:var(--text)" title="Node.js"><i class="fab fa-node-js" aria-label="Node.js"></i></span>
+        <span style="font-size:2.2rem;color:var(--text)" title="AWS"><i class="fab fa-aws" aria-label="Amazon Web Services"></i></span>
+        <span style="font-size:2.2rem;color:var(--text)" title="Docker"><i class="fab fa-docker" aria-label="Docker"></i></span>
+        <span style="font-size:2.2rem;color:var(--text)" title="GitHub"><i class="fab fa-github" aria-label="GitHub"></i></span>
+        <span style="font-size:2.2rem;color:var(--text)" title="Android"><i class="fab fa-android" aria-label="Android"></i></span>
+        <span style="font-size:2.2rem;color:var(--text)" title="Apple"><i class="fab fa-apple" aria-label="iOS/Apple"></i></span>
+        <span style="font-size:2.2rem;color:var(--text)" title="Linux"><i class="fab fa-linux" aria-label="Linux"></i></span>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- ─── FOOTER ─── -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo" aria-label="SkillForge Academy">
+            <i class="fas fa-graduation-cap" aria-hidden="true"></i>
+            <span>SkillForge <strong>Academy</strong></span>
+          </a>
+          <p>Empowering learners worldwide with premium, industry-relevant tech education since 2020.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Follow us on Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+            <a href="#" aria-label="Follow us on Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+            <a href="#" aria-label="Connect on LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+            <a href="#" aria-label="Follow on Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+            <a href="#" aria-label="Subscribe on YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="learning-paths.html">Learning Paths</a></li>
+            <li><a href="instructors.html">Instructors</a></li>
+            <li><a href="resources.html">Resources</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="success-stories.html">Success Stories</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-newsletter">
+          <h4>Stay Updated</h4>
+          <p>Get the latest courses and tech news delivered weekly.</p>
+          <form class="footer-newsletter-form" id="footer-newsletter" novalidate>
+            <input type="email" placeholder="Your email address" aria-label="Email for newsletter" required>
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 SkillForge Academy. All rights reserved.</p>
+        <p>Designed with <i class="fas fa-heart" aria-hidden="true"></i> for learners worldwide.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CDN Scripts -->
+  <!-- jQuery — AJAX and DOM manipulation -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <!-- Bootstrap 5 Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- AOS — Scroll Animations -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <!-- Swiper.js -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <!-- Lightbox2 -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
+
+  <!-- Custom Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <!-- AJAX Script -->
+  <script src="js/ajax.js"></script>
+</body>
+</html>
+

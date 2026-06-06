@@ -1,0 +1,263 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse 1,200+ expert-led courses in web development, data science, AI, cloud, cybersecurity, and more at SkillForge Academy.">
+  <title>Courses — SkillForge Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar scrolled" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <div class="nav-brand">
+        <a href="index.html" class="logo">
+          <i class="fas fa-graduation-cap" aria-hidden="true"></i>
+          <span>SkillForge <strong>Academy</strong></span>
+        </a>
+      </div>
+      <ul class="nav-menu" id="nav-menu" role="menubar">
+        <li role="none"><a href="index.html" class="nav-link" role="menuitem">Home</a></li>
+        <li role="none"><a href="courses.html" class="nav-link active" role="menuitem">Courses</a></li>
+        <li role="none"><a href="learning-paths.html" class="nav-link" role="menuitem">Learning Paths</a></li>
+        <li role="none"><a href="instructors.html" class="nav-link" role="menuitem">Instructors</a></li>
+        <li role="none"><a href="resources.html" class="nav-link" role="menuitem">Resources</a></li>
+        <li role="none"><a href="success-stories.html" class="nav-link" role="menuitem">Success Stories</a></li>
+        <li role="none"><a href="faq.html" class="nav-link" role="menuitem">FAQ</a></li>
+        <li role="none"><a href="contact.html" class="nav-link" role="menuitem">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark/light mode">
+          <i class="fas fa-moon" aria-hidden="true"></i>
+        </button>
+        <a href="courses.html" class="btn btn-primary">
+          <i class="fas fa-rocket" aria-hidden="true"></i> Get Started
+        </a>
+        <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle menu">
+          <i class="fas fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+  <!-- Page Hero -->
+  <section class="page-hero" aria-labelledby="courses-heading">
+    <div class="container">
+      <div class="page-hero-content">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <i class="fas fa-chevron-right" aria-hidden="true"></i>
+          <span>Courses</span>
+        </nav>
+        <h1 id="courses-heading" data-aos="fade-up">Browse Our <span style="color:var(--accent)">1,200+</span> Courses</h1>
+        <p data-aos="fade-up" data-aos-delay="100">Expert-designed, industry-ready courses across 7 technology domains. Find your perfect learning journey.</p>
+
+        <!-- Live Search (AJAX Feature 4) -->
+        <div class="search-live-wrapper" style="max-width:560px;margin:24px auto 0;position:relative" data-aos="fade-up" data-aos-delay="200">
+          <div class="search-box" style="max-width:100%">
+            <i class="fas fa-search" aria-hidden="true"></i>
+            <input type="search" id="course-search-live" placeholder="Search courses, topics, instructors..." aria-label="Search courses" autocomplete="off">
+          </div>
+          <!-- Live search dropdown results -->
+          <div id="search-results-live"
+               style="display:none;position:absolute;top:calc(100% + 8px);left:0;right:0;background:var(--bg-card);border-radius:var(--radius-lg);border:1px solid var(--border);box-shadow:var(--shadow-xl);z-index:100;max-height:400px;overflow-y:auto"
+               role="listbox" aria-label="Search results">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Course Stats Bar -->
+  <div style="background:var(--bg-secondary);border-bottom:1px solid var(--border);padding:16px 0">
+    <div class="container" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px">
+      <div style="display:flex;gap:24px;flex-wrap:wrap">
+        <span style="font-size:0.9rem;color:var(--text-light)"><i class="fas fa-book-open" style="color:var(--primary);margin-right:6px"></i><strong style="color:var(--text)">1,200+</strong> Courses</span>
+        <span style="font-size:0.9rem;color:var(--text-light)"><i class="fas fa-users" style="color:var(--secondary);margin-right:6px"></i><strong style="color:var(--text)">500K+</strong> Students</span>
+        <span style="font-size:0.9rem;color:var(--text-light)"><i class="fas fa-star" style="color:#F59E0B;margin-right:6px"></i><strong style="color:var(--text)">4.8</strong> Avg Rating</span>
+        <span style="font-size:0.9rem;color:var(--text-light)"><i class="fas fa-certificate" style="color:var(--accent);margin-right:6px"></i>All include <strong style="color:var(--text)">Certificates</strong></span>
+      </div>
+      <span style="font-size:0.85rem;color:var(--text-lighter)">Updated December 2025</span>
+    </div>
+  </div>
+
+  <!-- Courses Section -->
+  <section class="section" aria-labelledby="all-courses-heading">
+    <div class="container">
+
+      <!-- Filter Bar (jQuery Feature: Course Filtering) -->
+      <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px;margin-bottom:32px" data-aos="fade-up">
+        <div>
+          <h2 id="all-courses-heading" style="font-size:1.4rem;margin-bottom:4px">All Courses</h2>
+          <p style="font-size:0.88rem;color:var(--text-light)">Showing <strong>12</strong> of 1,200+ courses</p>
+        </div>
+        <div class="search-box" style="max-width:280px">
+          <i class="fas fa-search" aria-hidden="true"></i>
+          <input type="search" id="course-search" placeholder="Filter results..." aria-label="Filter courses">
+        </div>
+      </div>
+
+      <!-- Category Filter Buttons (jQuery + AJAX Feature 5) -->
+      <div class="filter-bar" data-aos="fade-up" role="group" aria-label="Course category filters">
+        <button class="filter-btn active" data-filter="all" data-ajax-filter="all" aria-pressed="true">
+          <i class="fas fa-th" aria-hidden="true"></i> All Courses
+        </button>
+        <button class="filter-btn" data-filter="web-development" data-ajax-filter="web-development" aria-pressed="false">
+          <i class="fas fa-code" aria-hidden="true"></i> Web Dev
+        </button>
+        <button class="filter-btn" data-filter="data-science" data-ajax-filter="data-science" aria-pressed="false">
+          <i class="fas fa-chart-bar" aria-hidden="true"></i> Data Science
+        </button>
+        <button class="filter-btn" data-filter="ai-ml" data-ajax-filter="ai-ml" aria-pressed="false">
+          <i class="fas fa-brain" aria-hidden="true"></i> AI & ML
+        </button>
+        <button class="filter-btn" data-filter="cloud-computing" data-ajax-filter="cloud-computing" aria-pressed="false">
+          <i class="fas fa-cloud" aria-hidden="true"></i> Cloud
+        </button>
+        <button class="filter-btn" data-filter="cybersecurity" data-ajax-filter="cybersecurity" aria-pressed="false">
+          <i class="fas fa-shield-alt" aria-hidden="true"></i> Security
+        </button>
+        <button class="filter-btn" data-filter="mobile-development" data-ajax-filter="mobile-development" aria-pressed="false">
+          <i class="fas fa-mobile-alt" aria-hidden="true"></i> Mobile
+        </button>
+        <button class="filter-btn" data-filter="ui-ux-design" data-ajax-filter="ui-ux-design" aria-pressed="false">
+          <i class="fas fa-palette" aria-hidden="true"></i> UI/UX
+        </button>
+      </div>
+
+      <!-- Course Grid — AJAX Loaded (ajax.js: loadCourses) -->
+      <div class="grid-3 courses-grid" id="courses-grid" role="list" aria-live="polite" aria-label="Course listings">
+        <div class="loading-spinner" style="grid-column:1/-1">
+          <div class="spinner"></div>
+        </div>
+      </div>
+
+      <!-- Load More -->
+      <div class="text-center mt-48" data-aos="fade-up">
+        <p style="color:var(--text-light);margin-bottom:20px">Showing 12 of <strong>1,200+</strong> courses available</p>
+        <a href="#" class="btn btn-outline btn-lg" id="load-more-btn">
+          <i class="fas fa-plus" aria-hidden="true"></i> Load More Courses
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Course Benefits Strip -->
+  <section class="section-sm" style="background:linear-gradient(135deg,var(--primary),var(--secondary));color:#fff" aria-label="Course benefits">
+    <div class="container">
+      <div class="grid-4" style="text-align:center">
+        <div data-aos="zoom-in" data-aos-delay="100">
+          <i class="fas fa-infinity" style="font-size:2rem;margin-bottom:10px;opacity:0.8" aria-hidden="true"></i>
+          <h4 style="color:#fff;margin-bottom:4px">Lifetime Access</h4>
+          <p style="color:rgba(255,255,255,0.7);font-size:0.88rem">Learn at your own pace, forever</p>
+        </div>
+        <div data-aos="zoom-in" data-aos-delay="200">
+          <i class="fas fa-certificate" style="font-size:2rem;margin-bottom:10px;opacity:0.8" aria-hidden="true"></i>
+          <h4 style="color:#fff;margin-bottom:4px">Certificates</h4>
+          <p style="color:rgba(255,255,255,0.7);font-size:0.88rem">Industry-recognised credentials</p>
+        </div>
+        <div data-aos="zoom-in" data-aos-delay="300">
+          <i class="fas fa-mobile-alt" style="font-size:2rem;margin-bottom:10px;opacity:0.8" aria-hidden="true"></i>
+          <h4 style="color:#fff;margin-bottom:4px">Mobile Access</h4>
+          <p style="color:rgba(255,255,255,0.7);font-size:0.88rem">Learn anywhere on any device</p>
+        </div>
+        <div data-aos="zoom-in" data-aos-delay="400">
+          <i class="fas fa-undo" style="font-size:2rem;margin-bottom:10px;opacity:0.8" aria-hidden="true"></i>
+          <h4 style="color:#fff;margin-bottom:4px">30-Day Refund</h4>
+          <p style="color:rgba(255,255,255,0.7);font-size:0.88rem">100% money-back guarantee</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <i class="fas fa-graduation-cap" aria-hidden="true"></i>
+            <span>SkillForge <strong>Academy</strong></span>
+          </a>
+          <p>Empowering learners worldwide with premium, industry-relevant tech education.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="learning-paths.html">Learning Paths</a></li>
+            <li><a href="instructors.html">Instructors</a></li>
+            <li><a href="resources.html">Resources</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="success-stories.html">Success Stories</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-newsletter">
+          <h4>Stay Updated</h4>
+          <p>Get latest courses and tech news weekly.</p>
+          <form class="footer-newsletter-form" id="footer-newsletter" novalidate>
+            <input type="email" placeholder="Your email address" aria-label="Email for newsletter" required>
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 SkillForge Academy. All rights reserved.</p>
+        <p>Designed with <i class="fas fa-heart"></i> for learners worldwide.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/ajax.js"></script>
+
+  <script>
+    // Load more simulation
+    $('#load-more-btn').on('click', function(e) {
+      e.preventDefault();
+      $(this).html('<i class="fas fa-spinner fa-spin"></i> Loading...');
+      setTimeout(() => {
+        window.showToast('info', 'All available courses are displayed. More coming soon!', 3000);
+        $(this).html('<i class="fas fa-check"></i> All Courses Loaded');
+        $(this).prop('disabled', true).css('opacity', '0.6');
+      }, 1500);
+    });
+  </script>
+</body>
+</html>
+
